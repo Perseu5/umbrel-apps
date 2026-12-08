@@ -1,0 +1,29 @@
+manifestVersion: 1
+id: gh0st-tsukidash
+category: ai
+name: TsukiDash
+version: "0.1.0"
+tagline: Mission-control dashboard for Hermes Agent
+description: >-
+  A HUD-style dashboard for Hermes Agent: chat with each Hermes profile,
+  and swipe between Home, Tasks, Team, Health and Projects screens.
+
+
+  Setup: in the Hermes Agent dashboard, add API_SERVER_ENABLED=true,
+  API_SERVER_HOST=0.0.0.0 and API_SERVER_KEY=<a long random string> to its
+  environment and restart the gateway. Then paste the same key into
+  TsukiDash → Settings → Hermes.
+developer: gh0st
+website: ""
+dependencies:
+  - hermes-agent
+repo: ""
+support: ""
+port: 3742
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: ""
+submitter: gh0st
+submission: ""

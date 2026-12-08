@@ -1,0 +1,20 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: gh0st-tsukidash_web_1
+      APP_PORT: 3000
+
+  web:
+    image: ghcr.io/perseu5/tsukidash:0.1.0@sha256:b50712cc03f39a61c0f963926f6a9aac5b789723d982d81d6e738ca78aac280e
+    user: "1000:1000"
+    restart: on-failure
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    environment:
+      # Hermes Agent's API server inside the official hermes-agent app, reached
+      # over Umbrel's internal Docker network; port 8642 is never exposed on the LAN.
+      HERMES_URL: http://hermes-agent_web_1:8642
+      TSUKIDASH_FS_ROOT: /data/projects
+      TSUKIDASH_DATA_DIR: /data/state
