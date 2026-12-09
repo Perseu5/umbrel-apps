@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-tsukidash
 category: ai
 name: TsukiDash
-version: "0.1.1"
+version: "0.1.2"
 tagline: Mission-control dashboard for Hermes Agent
 description: >-
   A HUD-style dashboard for Hermes Agent: chat with each Hermes profile,
@@ -25,9 +25,8 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Chat now shows what Hermes is doing before it answers: its reasoning, each
-  tool it runs and status notes, folding to a summary once the reply is in.
-  The agent avatar is now an animated holographic globe, and the placeholder
-  weather is hidden.
+  The holographic globe, agent names and chat now follow your theme color, and
+  you can rename your agent in Settings → Hermes. The Health screen is hidden
+  for now.
 submitter: gh0st
 submission: ""
