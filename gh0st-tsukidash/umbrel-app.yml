@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-tsukidash
 category: ai
 name: TsukiDash
-version: "0.2.6"
+version: "0.2.7"
 tagline: Mission-control dashboard for Hermes Agent
 description: >-
   A HUD-style dashboard for Hermes Agent: chat with each Hermes profile,
@@ -25,9 +25,9 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Adds a device API so the TsukiWatch (ESP32 round AMOLED) can talk to
-  Hermes: hold a button, speak, and hear the answer. Create a device token
-  in Settings → Voice → Devices and enter it on the watch. Only the device
-  API skips the Umbrel login, and it requires that token.
+  TsukiWatch conversations now stay in one Hermes chat ("Watch: …") instead
+  of starting a new chat for every question, and a turn that takes Hermes
+  too long now ends with a clear message instead of leaving the watch
+  waiting.
 submitter: gh0st
 submission: ""

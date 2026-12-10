@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/device/*"
 
   web:
-    image: ghcr.io/perseu5/tsukidash:0.2.6@sha256:329f554c2e1dad00a052080a3d0a7a945355a2169aed74ee8abe3c472d4467bc
+    image: ghcr.io/perseu5/tsukidash:0.2.7@sha256:e2026a3a9b0180936267b7ffc313b5baf601c2b668ba31ab88fca6a78a8752eb
     user: "1000:1000"
     restart: on-failure
     volumes:
