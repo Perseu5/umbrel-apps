@@ -7,7 +7,7 @@ services:
       APP_PORT: 3000
 
   web:
-    image: ghcr.io/perseu5/tsukidash:0.1.5@sha256:148d0becebbd1080665911be1f4b07e474a2e9a1af30550611d8991a5de29809
+    image: ghcr.io/perseu5/tsukidash:0.1.6@sha256:231ac33d8b0fe794cebd1bd9a13079ddacd293d41b7f76eac6fc6c2757ea8da5
     user: "1000:1000"
     restart: on-failure
     volumes:
