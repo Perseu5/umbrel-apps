@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-tsukidash
 category: ai
 name: TsukiDash
-version: "0.2.1"
+version: "0.2.2"
 tagline: Mission-control dashboard for Hermes Agent
 description: >-
   A HUD-style dashboard for Hermes Agent: chat with each Hermes profile,
@@ -25,9 +25,10 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Live mode: click the globe, tap LIVE, or say your wake phrase and the globe
-  takes center stage for a hands-free voice conversation. Replies are short and
-  spoken, and you can interrupt anytime by talking. Ends with End, Escape, or
-  after a minute of silence.
+  You can now see that the microphone is hearing you: a level ring around the
+  live globe, level bars, reacting mic icons, and a level bar in Settings →
+  Voice → Test microphone. Audio paused by the browser is resumed (or you're
+  asked to click), quiet microphones are picked up, and transcription errors
+  are shown instead of nothing happening.
 submitter: gh0st
 submission: ""
