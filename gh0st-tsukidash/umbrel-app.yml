@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-tsukidash
 category: ai
 name: TsukiDash
-version: "0.1.3"
+version: "0.1.4"
 tagline: Mission-control dashboard for Hermes Agent
 description: >-
   A HUD-style dashboard for Hermes Agent: chat with each Hermes profile,
@@ -25,10 +25,10 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Your Hermes chats are now on the Home screen: open past chats, continue
-  TsukiDash's own, branch chats from other Hermes apps, or start new ones.
-  Settings are now saved on the server and shared by all your devices (your
-  current browser's settings move over automatically), and the layout adapts
-  to phones, tablets, laptops and TVs, with a per-device Display Scale.
+  Voice: talk to Hermes with the mic button, have replies read aloud, and
+  optionally wake it with "Hey <agent name>". Uses local voice apps on your
+  Umbrel (LocalAI for Whisper and Piper, or Kokoro for speech); set them up in
+  Settings → Voice. Browsers only allow the microphone over HTTPS; spoken
+  replies work everywhere.
 submitter: gh0st
 submission: ""
