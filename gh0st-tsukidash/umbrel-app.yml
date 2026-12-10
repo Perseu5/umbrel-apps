@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-tsukidash
 category: ai
 name: TsukiDash
-version: "0.2.0"
+version: "0.2.1"
 tagline: Mission-control dashboard for Hermes Agent
 description: >-
   A HUD-style dashboard for Hermes Agent: chat with each Hermes profile,
@@ -25,9 +25,9 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Speech recognition is now built in: TsukiDash runs its own Whisper engine
-  (English) next to the dashboard, so talking to Hermes and the wake phrase
-  work without LocalAI. Everything stays on your Umbrel. Browsers only allow
-  the microphone over HTTPS.
+  Live mode: click the globe, tap LIVE, or say your wake phrase and the globe
+  takes center stage for a hands-free voice conversation. Replies are short and
+  spoken, and you can interrupt anytime by talking. Ends with End, Escape, or
+  after a minute of silence.
 submitter: gh0st
 submission: ""
