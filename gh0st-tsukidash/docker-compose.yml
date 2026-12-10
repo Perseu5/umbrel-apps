@@ -5,9 +5,12 @@ services:
     environment:
       APP_HOST: gh0st-tsukidash_web_1
       APP_PORT: 3000
+      # Hardware clients (the TsukiWatch) can't do the Umbrel login. Only the
+      # device API skips it; those routes require TsukiDash's own device token.
+      PROXY_AUTH_WHITELIST: "/api/device/*"
 
   web:
-    image: ghcr.io/perseu5/tsukidash:0.2.5@sha256:f88f878df6c73d5cd75e0cf0cf4c78459501644bd40245987153a57ac422544e
+    image: ghcr.io/perseu5/tsukidash:0.2.6@sha256:329f554c2e1dad00a052080a3d0a7a945355a2169aed74ee8abe3c472d4467bc
     user: "1000:1000"
     restart: on-failure
     volumes:
