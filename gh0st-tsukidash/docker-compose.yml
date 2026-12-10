@@ -7,7 +7,7 @@ services:
       APP_PORT: 3000
 
   web:
-    image: ghcr.io/perseu5/tsukidash:0.2.3@sha256:9d4c994f0200cbb3aa3aa00f94d4592c313245b67a0279de7c52d3604073fb93
+    image: ghcr.io/perseu5/tsukidash:0.2.4@sha256:d159ab747cdb205a5d93ca0b347f9da481a286c1ae776c1eb0c6e17145fecc50
     user: "1000:1000"
     restart: on-failure
     volumes:
@@ -21,10 +21,10 @@ services:
       # Built-in speech recognition (the whisper service below).
       TSUKIDASH_BUILTIN_STT_URL: http://gh0st-tsukidash_whisper_1:8080
 
-  # whisper.cpp + English Whisper base model (both MIT), for talking to Hermes.
+  # whisper.cpp + English Whisper base model + Silero VAD (all MIT), for talking to Hermes.
   # Only reachable by TsukiDash on Umbrel's internal network.
   whisper:
-    image: ghcr.io/perseu5/tsukidash:whisper-1.9.6@sha256:34ada69eb5751cf45dd939d881084ec2f1cf9fbc5eee8b639a9a1e8509871d12
+    image: ghcr.io/perseu5/tsukidash:whisper-1.9.6-2@sha256:326b728514283c368e385e315fe8b2e1571b6109d4ff06d4113818694c47e02b
     restart: on-failure
     environment:
       WHISPER_THREADS: "4"

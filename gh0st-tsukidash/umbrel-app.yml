@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-tsukidash
 category: ai
 name: TsukiDash
-version: "0.2.3"
+version: "0.2.4"
 tagline: Mission-control dashboard for Hermes Agent
 description: >-
   A HUD-style dashboard for Hermes Agent: chat with each Hermes profile,
@@ -25,9 +25,9 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Live mode: interrupting by talking over a reply works much more reliably,
-  and you can tap the globe (or press Space) to stop it instantly. Live
-  answers are kept short and quick to start; ask for detail ("explain in
-  detail", "walk me through") for a fuller answer. Typed chat is unchanged.
+  Live mode: only actual speech interrupts a reply now. Background noise like
+  fans, hum, knocks or rustling no longer stops it, and a possible
+  interruption just turns the reply down until it's confirmed. Speech
+  recognition also ignores non-speech sounds instead of guessing at words.
 submitter: gh0st
 submission: ""
