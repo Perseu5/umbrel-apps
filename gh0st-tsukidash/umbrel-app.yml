@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-tsukidash
 category: ai
 name: TsukiDash
-version: "0.2.4"
+version: "0.2.5"
 tagline: Mission-control dashboard for Hermes Agent
 description: >-
   A HUD-style dashboard for Hermes Agent: chat with each Hermes profile,
@@ -25,9 +25,9 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Live mode: only actual speech interrupts a reply now. Background noise like
-  fans, hum, knocks or rustling no longer stops it, and a possible
-  interruption just turns the reply down until it's confirmed. Speech
-  recognition also ignores non-speech sounds instead of guessing at words.
+  Projects with a 3D model now open with the model center stage. The README,
+  files, selected file and project info hover around it and open as
+  draggable windows. Rotating the model or moving windows no longer swipes
+  to another screen.
 submitter: gh0st
 submission: ""
