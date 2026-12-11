@@ -58,7 +58,7 @@ services:
       - curl --fail --silent --show-error --output /dev/null http://127.0.0.1:18080/readyz && socat -T1 - TCP:127.0.0.1:15051
         </dev/null >/dev/null
       timeout: 3s
-    image: ghcr.io/theandersmadsen/luma/cosmos:474dae6401e76b348e5d33364ea160daad48bca6@sha256:178af9c88c1252a39f54544cf4c49a2b87520c6465098a4932b1aa5a17e9c090
+    image: ghcr.io/theandersmadsen/luma/cosmos:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:656776bff1f50443886c3f0363f01a2f378dbb3591a4cff0c56067c0bdbcf127
     init: true
     labels:
       dk.andersmadsen.luma.component: cosmos
@@ -185,7 +185,7 @@ services:
       - curl --fail --silent --show-error --output /dev/null http://127.0.0.1:18080/readyz && socat -T1 - TCP:127.0.0.1:15051
         </dev/null >/dev/null
       timeout: 3s
-    image: ghcr.io/theandersmadsen/luma/cosmos:474dae6401e76b348e5d33364ea160daad48bca6@sha256:178af9c88c1252a39f54544cf4c49a2b87520c6465098a4932b1aa5a17e9c090
+    image: ghcr.io/theandersmadsen/luma/cosmos:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:656776bff1f50443886c3f0363f01a2f378dbb3591a4cff0c56067c0bdbcf127
     init: true
     labels:
       dk.andersmadsen.luma.component: cosmos
@@ -295,8 +295,8 @@ services:
     - LUMA_PIN_BRIDGE_TOKEN_FILE=/run/secrets/pin_bridge_control_token
     - LUMA_PIN_BRIDGE_URL=http://center-iroh-bridge:18080
     - LUMA_PIN_RELEASE_DIR=/var/lib/luma/pin-releases
-    - LUMA_PIN_RELEASE_EXPECTED_ID=69df6bd4c5f96351b6e76baeeaa92d19699124c7584fec772a7bde663968cc70
-    - LUMA_PIN_RELEASE_EXPECTED_MANIFEST_SHA256=04c7f56c4f94df339f856b275501e7a05a415bd5fd055e4b2c666b9229d7d7cf
+    - LUMA_PIN_RELEASE_EXPECTED_ID=050d30c36beca5d13753763838dbc2660604e1bb43373db85721e286e27bf713
+    - LUMA_PIN_RELEASE_EXPECTED_MANIFEST_SHA256=024d07d2de71b1009232d7939613d3cf4dcd26104430279df54b7510efa21d7b
     - LUMA_PIN_SETUP_ORIGIN=${LUMA_PUBLIC_ORIGIN:-}
     - LUMA_SPOTIFY_ADAPTER_TOKEN_FILE=/run/secrets/spotify_adapter_token
     - LUMA_SPOTIFY_ADAPTER_URL=http://spotify-adapter:18081
@@ -313,7 +313,7 @@ services:
       - -e
       - fetch('http://127.0.0.1:4000/api/version').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))
       timeout: 5s
-    image: ghcr.io/theandersmadsen/luma/center:474dae6401e76b348e5d33364ea160daad48bca6@sha256:6032da38b6e4994eb15f9df626d7703d4c15eb183c178846750ac94d865f031d
+    image: ghcr.io/theandersmadsen/luma/center:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:332b8282bae03bf17540e65cbbcd1d3475ca31f56e97814d54ec614bf3a35f99
     init: true
     labels:
       dk.andersmadsen.luma.component: center
@@ -373,7 +373,7 @@ services:
       - -e
       - require('node:net').connect(18082,'127.0.0.1').on('connect',()=>process.exit(0)).on('error',()=>process.exit(1))
       timeout: 5s
-    image: ghcr.io/theandersmadsen/luma/center:474dae6401e76b348e5d33364ea160daad48bca6@sha256:6032da38b6e4994eb15f9df626d7703d4c15eb183c178846750ac94d865f031d
+    image: ghcr.io/theandersmadsen/luma/center:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:332b8282bae03bf17540e65cbbcd1d3475ca31f56e97814d54ec614bf3a35f99
     init: true
     labels:
       dk.andersmadsen.luma.component: youtube-proof
@@ -428,7 +428,7 @@ services:
       - '4'
       - http://127.0.0.1:18080/__health
       timeout: 5s
-    image: ghcr.io/theandersmadsen/luma/center-iroh-bridge:474dae6401e76b348e5d33364ea160daad48bca6@sha256:ffe55cb890532faf1f89c34ce1c3efd643feaad7a3c9a91dd7716440f21222e5
+    image: ghcr.io/theandersmadsen/luma/center-iroh-bridge:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:94f12d5cda1117ee275c72a4b5735164493a32053cf05e1a48e1c34cedca2b10
     labels:
       dk.andersmadsen.luma.component: center-iroh-bridge
       dk.andersmadsen.luma.environment: production
@@ -512,7 +512,7 @@ services:
       - curl --fail --silent --show-error --output /dev/null http://127.0.0.1:18080/readyz && socat -T1 - TCP:127.0.0.1:15051
         </dev/null >/dev/null
       timeout: 3s
-    image: ghcr.io/theandersmadsen/luma/cosmos:474dae6401e76b348e5d33364ea160daad48bca6@sha256:178af9c88c1252a39f54544cf4c49a2b87520c6465098a4932b1aa5a17e9c090
+    image: ghcr.io/theandersmadsen/luma/cosmos:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:656776bff1f50443886c3f0363f01a2f378dbb3591a4cff0c56067c0bdbcf127
     init: true
     labels:
       dk.andersmadsen.luma.component: cosmos
@@ -597,7 +597,7 @@ services:
       - curl --fail --silent --show-error --output /dev/null http://127.0.0.1:18080/readyz && socat -T1 - TCP:127.0.0.1:15051
         </dev/null >/dev/null
       timeout: 3s
-    image: ghcr.io/theandersmadsen/luma/cosmos:474dae6401e76b348e5d33364ea160daad48bca6@sha256:178af9c88c1252a39f54544cf4c49a2b87520c6465098a4932b1aa5a17e9c090
+    image: ghcr.io/theandersmadsen/luma/cosmos:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:656776bff1f50443886c3f0363f01a2f378dbb3591a4cff0c56067c0bdbcf127
     init: true
     labels:
       dk.andersmadsen.luma.component: cosmos
@@ -744,7 +744,7 @@ services:
       - curl --fail --silent --show-error --output /dev/null http://127.0.0.1:18080/readyz && socat -T1 - TCP:127.0.0.1:15051
         </dev/null >/dev/null
       timeout: 3s
-    image: ghcr.io/theandersmadsen/luma/cosmos:474dae6401e76b348e5d33364ea160daad48bca6@sha256:178af9c88c1252a39f54544cf4c49a2b87520c6465098a4932b1aa5a17e9c090
+    image: ghcr.io/theandersmadsen/luma/cosmos:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:656776bff1f50443886c3f0363f01a2f378dbb3591a4cff0c56067c0bdbcf127
     init: true
     labels:
       dk.andersmadsen.luma.component: cosmos
@@ -806,7 +806,7 @@ services:
       - 'exec 3<>/dev/tcp/127.0.0.1/9000 && printf ''GET /health/ready HTTP/1.0\r\n\r\n'' >&3 && grep -q ''"status": "UP"''
         <&3'
       timeout: 5s
-    image: ghcr.io/theandersmadsen/luma/keycloak:474dae6401e76b348e5d33364ea160daad48bca6@sha256:38f7c048c8b8e8b293e1c629d895f62eb66a9a7beab8c90c156806f977a3a271
+    image: ghcr.io/theandersmadsen/luma/keycloak:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:48dc37616c26e933f956a5eaf8b7811ed75d1acea3811a30cefb00afe3a9fb5c
     init: true
     labels:
       dk.andersmadsen.luma.component: identity
@@ -890,7 +890,7 @@ services:
       - curl --fail --silent --show-error --output /dev/null http://127.0.0.1:18080/readyz && socat -T1 - TCP:127.0.0.1:15051
         </dev/null >/dev/null
       timeout: 3s
-    image: ghcr.io/theandersmadsen/luma/cosmos:474dae6401e76b348e5d33364ea160daad48bca6@sha256:178af9c88c1252a39f54544cf4c49a2b87520c6465098a4932b1aa5a17e9c090
+    image: ghcr.io/theandersmadsen/luma/cosmos:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:656776bff1f50443886c3f0363f01a2f378dbb3591a4cff0c56067c0bdbcf127
     init: true
     labels:
       dk.andersmadsen.luma.component: cosmos
@@ -1013,7 +1013,7 @@ services:
       - curl --fail --silent --show-error --output /dev/null http://127.0.0.1:18080/readyz && socat -T1 - TCP:127.0.0.1:15051
         </dev/null >/dev/null
       timeout: 3s
-    image: ghcr.io/theandersmadsen/luma/cosmos:474dae6401e76b348e5d33364ea160daad48bca6@sha256:178af9c88c1252a39f54544cf4c49a2b87520c6465098a4932b1aa5a17e9c090
+    image: ghcr.io/theandersmadsen/luma/cosmos:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:656776bff1f50443886c3f0363f01a2f378dbb3591a4cff0c56067c0bdbcf127
     init: true
     labels:
       dk.andersmadsen.luma.component: cosmos
@@ -1117,7 +1117,7 @@ services:
       - --no-env-file
       - src/healthcheck.mjs
       timeout: 8s
-    image: ghcr.io/theandersmadsen/luma/spotify-adapter:474dae6401e76b348e5d33364ea160daad48bca6@sha256:dcc1dee442bee01689274ddd083e0953e386edd51b356f1d8e80a66b505c4846
+    image: ghcr.io/theandersmadsen/luma/spotify-adapter:23b284d36674cd1bc5741c2ca64109008d3b8305@sha256:e0d59a3a828f30abf52c34d689dcbd1a1bc268dce6d643af8906fdc9fcc1944d
     labels:
       dk.andersmadsen.luma.component: spotify-adapter
       dk.andersmadsen.luma.environment: production
@@ -1196,7 +1196,7 @@ services:
     profiles:
     - luma
   luma-init:
-    image: ghcr.io/perseu5/luma-umbrel:0.3.62@sha256:59a55150d9d98976a1895a12b0fe12488e9075af0cde33df120a0e6e63b94a2e
+    image: ghcr.io/perseu5/luma-umbrel:0.3.73@sha256:72aea4249ceafca1324b7124bae20937d470d0001f33d85b521853fb9e0a90c2
     profiles:
     - luma
     restart: 'no'
@@ -1210,7 +1210,7 @@ services:
     - ${APP_DATA_DIR}/data:/data
     network_mode: none
   portal:
-    image: ghcr.io/perseu5/luma-umbrel:0.3.62@sha256:59a55150d9d98976a1895a12b0fe12488e9075af0cde33df120a0e6e63b94a2e
+    image: ghcr.io/perseu5/luma-umbrel:0.3.73@sha256:72aea4249ceafca1324b7124bae20937d470d0001f33d85b521853fb9e0a90c2
     restart: on-failure
     init: true
     user: 0:0
