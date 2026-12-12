@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-luma
 category: ai
 name: Luma
-version: "0.3.74"
+version: "0.3.78"
 tagline: Your Ai Pin. Yours again.
 description: >-
   Luma recreates the Humane Ai Pin's cloud (Center and Cosmos) on your own
@@ -23,20 +23,23 @@ description: >-
   Humane or HP. You are responsible for the device, server, accounts,
   credentials, and third-party services you connect.
 releaseNotes: >-
-  Updates Luma from 0.3.73 to 0.3.74. Your setup, accounts and Pin pairing
+  Updates Luma from 0.3.74 to 0.3.78. Your setup, accounts and Pin pairing
   carry over; the first start after updating moves Luma's configuration to
-  the new release automatically.
+  the new release automatically. There is no Pin update in this release.
 
 
-  This release includes a Pin update (2026-12-11.2). After updating, connect
-  the Pin over USB and install it from Center's Software & updates page.
+  Health page: Center has a new Health tab for the nutrition your Ai Pin
+  tracks, with a calories ring, macronutrients against your daily goals,
+  the rest of your nutrients and the day's logged meals. Step back a day at
+  a time. Memories shows a live Health tile. Set goals and food restrictions
+  under Settings, Food & nutrition.
 
 
-  Laser Ink display: the laser now turns off about a second after your palm
-  is gone (instead of 3 to 8 seconds), turns off when your palm leaves the
-  camera's view and comes back when it returns, and the music progress wheel
-  redraws once a second instead of ten times. Brightness is unchanged. The
-  Pin runtime now uses 36 MB instead of 53 MB.
+  Ai Mic reasoning: the Ai Mic chat shows its thinking, the tools it used,
+  their inputs and outputs, and timing, right under each answer. With Save
+  diagnostics & reasoning enabled (Settings, Privacy & data), these traces
+  are saved per answer in My Data, Ai Mic, with expandable tool call cards
+  and copy buttons.
 developer: Anders Madsen (packaged for Umbrel by gh0st)
 website: https://github.com/TheAndersMadsen/luma
 dependencies: []
