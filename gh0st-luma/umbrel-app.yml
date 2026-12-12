@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-luma
 category: ai
 name: Luma
-version: "0.3.73"
+version: "0.3.74"
 tagline: Your Ai Pin. Yours again.
 description: >-
   Luma recreates the Humane Ai Pin's cloud (Center and Cosmos) on your own
@@ -23,20 +23,20 @@ description: >-
   Humane or HP. You are responsible for the device, server, accounts,
   credentials, and third-party services you connect.
 releaseNotes: >-
-  Updates Luma from 0.3.62 to 0.3.73. Your setup, accounts and Pin pairing
+  Updates Luma from 0.3.73 to 0.3.74. Your setup, accounts and Pin pairing
   carry over; the first start after updating moves Luma's configuration to
   the new release automatically.
 
 
-  YouTube Music plays again: songs had started answering "Music is
-  unavailable" because a large YouTube script was fetched through the Pin and
-  timed out on slow connections. Center now downloads it itself. Center's
-  Software & updates page no longer shows the Pin's Device Installer as
-  "Update available" when it is working as intended.
+  This release includes a Pin update (2026-12-11.2). After updating, connect
+  the Pin over USB and install it from Center's Software & updates page.
 
 
-  Server-only release: there is no Pin update or restart needed. The bundled
-  Pin release is now 2026-12-11.1.
+  Laser Ink display: the laser now turns off about a second after your palm
+  is gone (instead of 3 to 8 seconds), turns off when your palm leaves the
+  camera's view and comes back when it returns, and the music progress wheel
+  redraws once a second instead of ten times. Brightness is unchanged. The
+  Pin runtime now uses 36 MB instead of 53 MB.
 developer: Anders Madsen (packaged for Umbrel by gh0st)
 website: https://github.com/TheAndersMadsen/luma
 dependencies: []
