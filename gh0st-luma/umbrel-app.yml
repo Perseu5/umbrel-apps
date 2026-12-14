@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-luma
 category: ai
 name: Luma
-version: "0.3.78-1"
+version: "0.3.78-2"
 tagline: Your Ai Pin. Yours again.
 description: >-
   Luma recreates the Humane Ai Pin's cloud (Center and Cosmos) on your own
@@ -24,12 +24,12 @@ description: >-
   Humane or HP. You are responsible for the device, server, accounts,
   credentials, and third-party services you connect.
 releaseNotes: >-
-  Adds optional Tailscale (preview). Open Luma and choose Connect to
-  Tailscale to put Luma on your tailnet as "luma"; the page shows its
-  Tailscale address. This prepares for the Ai Pin reaching Luma on cellular
-  without router port forwards; the Pin itself needs a Luma build with
-  Tailscale support, which is not released yet. If you don't connect,
-  nothing changes. Luma itself is still 0.3.78, and your setup carries over.
+  Tailscale preview, continued: Luma's Traefik now passes the Ai Pin's
+  connection to Iroh's public relays (the link Center uses to reach the Pin,
+  needed for YouTube Music playback) through unchanged, still encrypted end
+  to end. A Pin running the Luma Tailnet add-on can send that link over
+  Tailscale, so it holds up on cellular. Nothing changes for Pins without the
+  add-on. Luma itself is still 0.3.78, and your setup carries over.
 developer: Anders Madsen (packaged for Umbrel by gh0st)
 website: https://github.com/TheAndersMadsen/luma
 dependencies: []

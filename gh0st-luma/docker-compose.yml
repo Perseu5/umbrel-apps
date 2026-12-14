@@ -1224,7 +1224,7 @@ services:
     mem_limit: 256m
     pids_limit: 128
   luma-init:
-    image: ghcr.io/perseu5/luma-umbrel:0.3.78-1@sha256:2ba704c098828a1d81aa062cf42654402cc03c3b9bdc901f79375a7f666d834c
+    image: ghcr.io/perseu5/luma-umbrel:0.3.78-2@sha256:ce844ab8bda949b8372507364e4a209b491bda5ea6ce9c3c666d1c675a37fea7
     profiles:
     - luma
     restart: 'no'
@@ -1238,7 +1238,7 @@ services:
     - ${APP_DATA_DIR}/data:/data
     network_mode: none
   portal:
-    image: ghcr.io/perseu5/luma-umbrel:0.3.78-1@sha256:2ba704c098828a1d81aa062cf42654402cc03c3b9bdc901f79375a7f666d834c
+    image: ghcr.io/perseu5/luma-umbrel:0.3.78-2@sha256:ce844ab8bda949b8372507364e4a209b491bda5ea6ce9c3c666d1c675a37fea7
     restart: on-failure
     init: true
     user: 0:0
