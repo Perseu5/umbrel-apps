@@ -1195,8 +1195,36 @@ services:
     - ${APP_DATA_DIR}/data/config/production/traefik-extra-certs:/etc/traefik/extra-certs:ro
     profiles:
     - luma
+  # Optional: puts Luma's edge on the owner's tailnet, so the Pin reaches it on
+  # cellular without a public address. Shares Traefik's network, so this node's
+  # tailnet address answers on Traefik's ports. Sign in from the Luma page.
+  tailscale:
+    image: tailscale/tailscale:v1.106.5@sha256:9119cc18a8d35d208f30dab95072c4311516c05f2419bc58b6f380008d10b387
+    profiles:
+    - luma
+    restart: on-failure
+    network_mode: service:traefik
+    depends_on:
+      traefik:
+        condition: service_started
+      luma-init:
+        condition: service_completed_successfully
+    environment:
+      TS_HOSTNAME: luma
+      TS_STATE_DIR: /var/lib/tailscale
+      TS_SOCKET: /var/lib/tailscale/tailscaled.sock
+      TS_USERSPACE: 'true'
+      TS_AUTH_ONCE: 'true'
+    volumes:
+    - ${APP_DATA_DIR}/data/volumes/tailscale:/var/lib/tailscale
+    cap_drop:
+    - ALL
+    security_opt:
+    - no-new-privileges:true
+    mem_limit: 256m
+    pids_limit: 128
   luma-init:
-    image: ghcr.io/perseu5/luma-umbrel:0.3.78@sha256:458d857a970b79904ad7c6b341b3b76b5e95bc80939fd65bb228547ddb5480ed
+    image: ghcr.io/perseu5/luma-umbrel:0.3.78-1@sha256:2ba704c098828a1d81aa062cf42654402cc03c3b9bdc901f79375a7f666d834c
     profiles:
     - luma
     restart: 'no'
@@ -1205,12 +1233,12 @@ services:
     - luma-umbrel
     - init
     environment:
-      LUMA_VOLUME_OWNERS: '{"center-data":"1000:1001","cosmos-pgdata":"70:70","cosmos-state":"65532:65532","iroh-bridge-data":"65532:65532","keycloak-data":"1000:0","traefik-acme":"0:0"}'
+      LUMA_VOLUME_OWNERS: '{"center-data":"1000:1001","cosmos-pgdata":"70:70","cosmos-state":"65532:65532","iroh-bridge-data":"65532:65532","keycloak-data":"1000:0","tailscale":"0:0","traefik-acme":"0:0"}'
     volumes:
     - ${APP_DATA_DIR}/data:/data
     network_mode: none
   portal:
-    image: ghcr.io/perseu5/luma-umbrel:0.3.78@sha256:458d857a970b79904ad7c6b341b3b76b5e95bc80939fd65bb228547ddb5480ed
+    image: ghcr.io/perseu5/luma-umbrel:0.3.78-1@sha256:2ba704c098828a1d81aa062cf42654402cc03c3b9bdc901f79375a7f666d834c
     restart: on-failure
     init: true
     user: 0:0
