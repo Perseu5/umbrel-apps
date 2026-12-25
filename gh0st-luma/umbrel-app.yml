@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-luma
 category: ai
 name: Luma
-version: "0.3.84-1"
+version: "0.3.84-2"
 tagline: Your Ai Pin. Yours again.
 description: >-
   Luma recreates the Humane Ai Pin's cloud (Center and Cosmos) on your own
@@ -31,7 +31,8 @@ releaseNotes: >-
   USB from Center (Settings, Advanced, Software & updates). The assistant's
   Muse conversation starts over once after this update. The Tailscale
   preview is removed: Luma on Umbrel now follows the official release only.
-  Your setup carries over.
+  Fixes Luma not starting after updating from 0.3.78-2. Your setup carries
+  over.
 developer: Anders Madsen (packaged for Umbrel by gh0st)
 website: https://github.com/TheAndersMadsen/luma
 dependencies: []

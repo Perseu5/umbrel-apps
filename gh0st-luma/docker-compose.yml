@@ -1196,7 +1196,7 @@ services:
     profiles:
     - luma
   luma-init:
-    image: ghcr.io/perseu5/luma-umbrel:0.3.84-1@sha256:867bba0c66f45de5a7dad29013e2d8819767a524f17b46763c0799b960bb50d1
+    image: ghcr.io/perseu5/luma-umbrel:0.3.84-2@sha256:4f1df9c9d5aca122f636af1a76d07dc91dd5dd4397567de45c4a118f4877dbc9
     profiles:
     - luma
     restart: 'no'
@@ -1210,7 +1210,7 @@ services:
     - ${APP_DATA_DIR}/data:/data
     network_mode: none
   portal:
-    image: ghcr.io/perseu5/luma-umbrel:0.3.84-1@sha256:867bba0c66f45de5a7dad29013e2d8819767a524f17b46763c0799b960bb50d1
+    image: ghcr.io/perseu5/luma-umbrel:0.3.84-2@sha256:4f1df9c9d5aca122f636af1a76d07dc91dd5dd4397567de45c4a118f4877dbc9
     restart: on-failure
     init: true
     user: 0:0
