@@ -2,7 +2,7 @@ manifestVersion: 1
 id: gh0st-luma
 category: ai
 name: Luma
-version: "0.3.84"
+version: "0.3.84-1"
 tagline: Your Ai Pin. Yours again.
 description: >-
   Luma recreates the Humane Ai Pin's cloud (Center and Cosmos) on your own
@@ -13,7 +13,6 @@ description: >-
   unused address on your network. Umbrel keeps ports 80 and 443 for itself, so
   Luma answers on that separate address, and your router forwards ports 443
   (and 80 for Let's Encrypt) to it. The Pin is pointed at that address.
-  Optional Tailscale support (preview) puts Luma on your tailnet.
 
 
   After setup, restart Luma once from the home screen. Umbrel then downloads
@@ -30,8 +29,9 @@ releaseNotes: >-
   long Pin uploads and downloads now get up to 15 minutes. The Pin fixes need
   the new Pin apps (2026-12-22.1): after Luma has updated, install them over
   USB from Center (Settings, Advanced, Software & updates). The assistant's
-  Muse conversation starts over once after this update. Your setup carries
-  over.
+  Muse conversation starts over once after this update. The Tailscale
+  preview is removed: Luma on Umbrel now follows the official release only.
+  Your setup carries over.
 developer: Anders Madsen (packaged for Umbrel by gh0st)
 website: https://github.com/TheAndersMadsen/luma
 dependencies: []
