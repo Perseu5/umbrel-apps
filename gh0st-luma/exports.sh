@@ -35,6 +35,16 @@ if [[ -r "${luma_env_file}" && -f "${EXPORTS_APP_DATA_DIR}/umbrel/setup-complete
     esac
     export "${BASH_REMATCH[1]}=${BASH_REMATCH[2]}"
   done < "${luma_env_file}"
+  # Which release this is comes from this app version, not from the file:
+  # luma-init moves the file to a new release only after Compose has read these,
+  # so the first start after an update would still report the old release.
+  # Update these with the images (operator's platform/distribution/version.json).
+  export LUMA_RELEASE_ID="811c6dfaeb427f943ff233a81564f09ff125b7d7"
+  export LUMA_RELEASE_VERSION="0.3.84"
+  export LUMA_RELEASE_TAG="v0.3.84"
+  export LUMA_RELEASE_PUBLISHED_AT="2026-12-22T10:58:11.143Z"
+  export LUMA_PIN_RELEASE_VERSION="2026-12-22.1"
+  export LUMA_PIN_RELEASE_VERSION_CODE="202612221"
   export COMPOSE_PROFILES="luma"
 fi
 # Parse-time placeholders before setup; nothing uses them until the profile is on.
